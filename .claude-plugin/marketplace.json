@@ -1,18 +1,27 @@
 {
   "name": "openclaw-session-manager",
-  "description": "Manage OpenClaw AI agent sessions - list, find, and compact sessions to reduce token usage",
+  "description": "OpenClaw Session Manager - Manage AI agent sessions",
   "owner": {
-    "name": "litangjuan",
-    "url": "https://github.com/litangjuan"
+    "name": "Branton Liu",
+    "email": "litangjuan@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "A Claude Code skill for managing OpenClaw AI agent sessions",
+    "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "openclaw-session-manager",
+      "source": "./",
+      "description": "Manage OpenClaw AI agent sessions - list, find, and compact sessions to reduce token usage",
       "version": "1.0.0",
-      "description": "Manage OpenClaw AI agent sessions - list, find, and compact sessions",
-      "path": "SKILL.md",
-      "tags": ["openclaw", "session-management", "discord", "telegram", "ai-agent"],
-      "homepage": "https://github.com/litangjuan/openclaw-session-manager"
+      "author": {
+        "name": "Branton Liu"
+      },
+      "homepage": "https://github.com/BrantonLiu/openclaw-session-manager",
+      "license": "MIT-0",
+      "keywords": ["openclaw", "session-management", "discord", "telegram", "ai-agent"],
+      "category": "productivity"
     }
   ]
 }
